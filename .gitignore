@@ -1,3 +1,9 @@
+# Virtuele omgeving
 .venv/
+
+# Python cachebestanden
 __pycache__/
 *.pyc
+
+# Persoonlijke configuratie
+config.py
