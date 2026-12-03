@@ -28,6 +28,10 @@ from Modules.uitlening import (
     materiaal_terugbrengen
 )
 
+from Modules.rapport import (
+    exporteer_uitleningen,
+    exporteer_beschikbaar_materiaal
+)
 
 def toon_menu():
     """Toont het hoofdmenu."""
@@ -47,6 +51,8 @@ def toon_menu():
     print("10. Alle uitleningen tonen")
     print("11. Actieve uitleningen tonen")
     print("12. Materiaal terugbrengen")
+    print("13. Uitleningen exporteren naar CSV")
+    print("14. Beschikbaar materiaal exporteren naar CSV")
     print("-----------------------------------")
     print("0. Afsluiten")
     print("===================================")
@@ -97,7 +103,13 @@ def main():
 
         elif keuze == "12":
             materiaal_terugbrengen()
-
+            
+        elif keuze == "13":
+            exporteer_uitleningen()
+            
+        elif keuze == "14":
+            exporteer_beschikbaar_materiaal()
+            
         elif keuze == "0":
             print("De uitleendienst wordt afgesloten.")
             break

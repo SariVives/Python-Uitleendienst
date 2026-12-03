@@ -7,3 +7,7 @@ __pycache__/
 
 # Persoonlijke configuratie
 config.py
+
+# Database en gegenereerde rapporten
+*.db
+*.csv
