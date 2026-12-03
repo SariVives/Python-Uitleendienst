@@ -43,11 +43,8 @@ De applicatie maakt gebruik van een SQLite-database om de gegevens op een gestru
 
 
 * Nieuwe leners registreren.
-
 * Alle leners tonen.
-
 * Lenergegevens aanpassen.
-
 * Leners verwijderen.
 
 
@@ -89,6 +86,14 @@ De applicatie maakt gebruik van een SQLite-database om de gegevens op een gestru
 
 
 * De CSV-bestanden kunnen geopend worden in Excel.
+
+
+
+### Objectgericht programmeren
+
+
+
+De applicatie maakt gebruik van een domeinklasse Materiaal om materiaalobjecten aan te maken. Elk materiaalobject bevat een naam, beschrijving en aantal.
 
 
 
@@ -134,6 +139,8 @@ Uitleendienst/
 │   ├── \_\_init\_\_.py
 
 │   ├── database.py
+
+│   ├── domein.py
 
 │   ├── materiaal.py
 

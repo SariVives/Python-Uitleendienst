@@ -7,6 +7,7 @@ Module voor het beheren van het materiaal
 """
 
 from Modules.database import verbind_met_database
+from Modules.domein import Materiaal
 
 def materiaal_toevoegen():
     """Voegt nieuw materiaal toe aan de database."""
@@ -14,13 +15,15 @@ def materiaal_toevoegen():
     beschrijving = input("Beschrijving: ")
     aantal = int(input("Aantal: "))
     
+    materiaal = Materiaal(naam, beschrijving, aantal)
+    
     verbinding = verbind_met_database()
     cursor = verbinding.cursor()
 
     cursor.execute("""
         INSERT INTO Materiaal (naam, beschrijving, aantal)
         VALUES (?, ?, ?)
-    """, (naam, beschrijving, aantal))
+    """, (materiaal.naam, materiaal.beschrijving, materiaal.aantal))
 
     verbinding.commit()
     verbinding.close()
